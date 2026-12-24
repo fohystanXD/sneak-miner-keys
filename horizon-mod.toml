@@ -1,0 +1,16 @@
+id = "sneak_miner_keys"
+name = "Sneak Miner Keys"
+version = "1.0.0"
+description = "Keys for the Sneak Miner mod: one turns the Excavator on or off, one the vein miner, one tree felling. Needs the Sneak Miner server mod."
+authors = ["fohystanXD"]
+api = "0.1"
+side = "client"
+capabilities = ["chat", "input"]
+experimental = ["input"]
+minecraft = "26.3"
+license = "MIT"
+
+[contact]
+homepage = "https://github.com/fohystanXD/sneak-miner-keys"
+sources = "https://github.com/fohystanXD/sneak-miner-keys"
+issues = "https://github.com/fohystanXD/sneak-miner-keys/issues"
